@@ -1,222 +1,132 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>KTLN | Services</title>
-
-    <link rel="canonical" href="https://getbootstrap.com/docs/5.0/examples/carousel/">
-
-    
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-
-    
-    <!-- Custom styles for this template -->
-    <link href="main.css" rel="stylesheet">
-    <link href="carousel.css" rel="stylesheet">
-
-        <style>
-     .navbar {
-        margin: 0px;
-        width: 100%;
-      position:fixed;
-      padding-top:0;
-  }
-
-    </style>
-    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services · KTLN Consulting</title>
+    <meta name="description" content="Landscape analysis, DEI consulting, surveys, workshops, data science, focus groups, NLP analysis, interview studies, and interactive web artifacts." />
+    <meta name="theme-color" content="#608475" />
+    <meta property="og:title" content="Services · KTLN Consulting" />
+    <meta property="og:description" content="Landscape analysis, DEI consulting, surveys, workshops, data science, focus groups, NLP analysis, interview studies, and interactive web artifacts." />
+    <meta property="og:image" content="brand/Logo_Pink.png" />
+    <link rel="icon" type="image/png" href="brand/Logo_Pink.png" />
+    <link rel="apple-touch-icon" href="brand/Logo_Pink.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Libre+Caslon+Display&amp;display=swap" />
+    <link rel="stylesheet" href="css/site.css" />
   </head>
-
-
-<body class="d-flex h-100  text-white main-body">
-
-<div class="d-flex w-100 h-100 p-3 mx-auto flex-column">
-
-  <nav class="navbar navbar-expand-sm navbar-dark sticky-top" style = "background: #608475">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="index.html"><img src = "assets/brand/Logo_LightPink.png" width = 60px></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="collapsibleNavbar">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link" href="index.html">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="about.html">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" href="services.html">Services</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="team.html">Team</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="contact.html">Work with us</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-<main>
-
-<!--   <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
-    <div class="carousel-indicators">
-      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
-    </div>
-    <div class="carousel-inner">
-      <div class="carousel-item active">
-        <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="#777"/></svg>
-
-        <div class="container">
-          <div class="carousel-caption text-start">
-            <h1>Header 1 Example</h1>
-            <p>Some representative placeholder content for the first slide of the carousel.</p>
-            <p><a class="btn btn-lg btn-primary" href="#">Sign up today</a></p>
-          </div>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="site-shell">
+      <header class="site-header">
+        <a href="index.html" class="brand"><img class="logo logo--compact" src="brand/Logo_Tan.png" alt="KTLN Consulting home" width="54" height="54" /></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation"><span></span><span></span></button>
+        <nav id="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html" class="active" aria-current="page">Services</a>
+          <a href="team.html">Team</a>
+          <a href="our-work.html">Our work</a>
+          <a href="work-with-us.html">Work with us</a>
+        </nav>
+        <a class="header-cta" href="work-with-us.html">Start a conversation <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 5l4 4-4 4" /></svg></a>
+      </header>
+      <main id="main">
+      <section class="services-grid-section">
+        <div class="services-intro">
+          <h1 class="services-title">Services</h1>
+          <p>We can lead a complete engagement or strengthen your team at a key moment.</p>
         </div>
-      </div>
-      <div class="carousel-item">
-        <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="#777"/></svg>
-
-        <div class="container">
-          <div class="carousel-caption">
-            <h1>Another example headline.</h1>
-            <p>Some representative placeholder content for the second slide of the carousel.</p>
-            <p><a class="btn btn-lg btn-primary" href="#">Learn more</a></p>
-          </div>
+        <div class="services-grid">
+          <article>
+            <div class="service-card-top"><svg class="service-bloom" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g><circle cx="50" cy="50" r="11" /><path d="M50 39C38 21 27 22 25 27c-2 7 7 15 25 23M61 50c18-12 17-23 12-25-7-2-15 7-23 25M50 61c12 18 23 17 25 12 2-7-7-15-25-23M39 50C21 38 22 27 27 25c7-2 15 7 23 25Z" /><circle class="bloom-accent" cx="50" cy="50" r="3" /></g></svg></div>
+            <h3>Landscape and System Analysis</h3><p>We perform landscape and systems analyses for external and internal organizational needs.</p>
+            <div class="mini-pattern mini-pattern--1"></div>
+          </article>
+          <article>
+            <div class="service-card-top"><svg class="service-bloom" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g><path d="M50 84V35M50 61C35 57 25 48 25 35c15-1 25 8 25 26ZM50 49c15-4 25-13 25-26-15-1-25 8-25 26Z" /><path class="bloom-accent" d="M34 84h32M40 90h20" /></g></svg></div>
+            <h3>Diversity, Equity, and Inclusion Consulting</h3><p>We help organizations come up with effective DEI policies and analyze their existing policies.</p>
+            <div class="mini-pattern mini-pattern--2"></div>
+          </article>
+          <article>
+            <div class="service-card-top"><svg class="service-bloom" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g><path d="M50 85c-3-25-3-43 0-58M50 58C35 56 26 47 25 34c14 0 24 8 25 24ZM50 68c14-1 24-9 27-22-14-2-25 5-27 22Z" /><circle class="bloom-accent" cx="50" cy="23" r="6" /></g></svg></div>
+            <h3>Survey Design, Conduction, and Analysis</h3><p>We design, conduct, and analyze survey data for your organization.</p>
+            <div class="mini-pattern mini-pattern--3"></div>
+          </article>
+          <article>
+            <div class="service-card-top"><svg class="service-bloom" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g><path d="M20 70c18-6 29-19 30-39M80 70C62 64 51 51 50 31M50 31c-13 0-21-8-21-19 12-1 20 6 21 19ZM50 31c13 0 21-8 21-19-12-1-20 6-21 19Z" /><path class="bloom-accent" d="M19 78c20-5 42-5 62 0" /></g></svg></div>
+            <h3>Workshops and Facilitation</h3><p>We design and facilitate workshops, courses, and charrettes with outside experts virtually and in person for your organization.</p>
+            <div class="mini-pattern mini-pattern--1"></div>
+          </article>
+          <article>
+            <div class="service-card-top"><svg class="service-bloom" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g><path d="M50 86V44M50 70c-17 0-27-8-30-22 16-3 28 5 30 22ZM50 58c17 0 27-8 30-22-16-3-28 5-30 22Z" /><path d="M36 33c0-10 6-18 14-22 8 4 14 12 14 22-8 6-20 6-28 0Z" /><path class="bloom-accent" d="M50 13v24" /></g></svg></div>
+            <h3>Data Science</h3><p>Conducting statistical analyses and collecting and processing quantitative data to help your organization make data informed decisions.</p>
+            <div class="mini-pattern mini-pattern--2"></div>
+          </article>
+          <article>
+            <div class="service-card-top"><svg class="service-bloom" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g><path d="M18 61c15-1 27-8 32-20 5 12 17 19 32 20M50 42V85" /><path d="M18 61c1 15 11 24 25 25M82 61c-1 15-11 24-25 25" /><circle cx="50" cy="32" r="10" /><circle class="bloom-accent" cx="50" cy="32" r="3" /></g></svg></div>
+            <h3>Focus Groups</h3><p>We design and conduct focus groups for internal and external stakeholders.</p>
+            <div class="mini-pattern mini-pattern--3"></div>
+          </article>
+          <article>
+            <div class="service-card-top"><svg class="service-bloom" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g><path d="M27 87c21-13 31-36 29-69M42 67c-13-1-21-8-24-19 12-2 21 4 24 19ZM51 49c14-2 23-10 25-23-14-1-23 7-25 23Z" /><path class="bloom-accent" d="M27 87c15 2 29-1 42-9" /></g></svg></div>
+            <h3>NLP Analysis</h3><p>We can take large amount of text files from your organization to summarize and find key insights for decision making and analysis.</p>
+            <div class="mini-pattern mini-pattern--1"></div>
+          </article>
+          <article>
+            <div class="service-card-top"><svg class="service-bloom" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g><path d="M50 86V47M50 68c-13-3-21-11-21-23 13 0 21 8 21 23ZM50 57c13-3 21-11 21-23-13 0-21 8-21 23Z" /><path d="M34 27c0-10 7-17 16-17s16 7 16 17c-8 8-24 8-32 0Z" /><path class="bloom-accent" d="M42 12c1 8 4 15 8 20 4-5 7-12 8-20" /></g></svg></div>
+            <h3>Qualitative Interview Studies</h3><p>We design and conduct research interviews to collect data and insights for your organization.</p>
+            <div class="mini-pattern mini-pattern--2"></div>
+          </article>
+          <article>
+            <div class="service-card-top"><svg class="service-bloom" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g><path d="M18 77c23-5 36-23 38-55M56 22c10 5 17 14 18 27M56 22c-8 5-13 12-14 22" /><circle cx="75" cy="52" r="7" /><circle cx="39" cy="48" r="6" /><circle class="bloom-accent" cx="56" cy="20" r="4" /></g></svg></div>
+            <h3>Interactive Web Artifacts</h3><p>We make professional data visualizations, interactive maps, interactive worksheets, and more artifacts for your organization.</p>
+            <div class="mini-pattern mini-pattern--3"></div>
+          </article>
         </div>
-      </div>
-      <div class="carousel-item">
-        <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="#777"/></svg>
-
-        <div class="container">
-          <div class="carousel-caption text-end">
-            <h1>One more for good measure.</h1>
-            <p>Some representative placeholder content for the third slide of this carousel.</p>
-            <p><a class="btn btn-lg btn-primary" href="#">Browse gallery</a></p>
-          </div>
+      </section>
+      <section class="callout">
+        <svg class="callout-vine callout-vine--left" viewBox="20 50 260 350" fill="none" aria-hidden="true">
+          <g class="vine-sway">
+            <path class="vine-line" d="M35 387c79-19 131-66 154-140 18-57 14-117-12-181" />
+            <path class="vine-line vine-line--leaf" d="M181 245c-54 2-89-23-105-73 51-8 88 16 105 73ZM184 201c48-13 76-46 78-98-50 4-77 36-78 98Z" />
+            <circle class="vine-dot" cx="35" cy="387" r="6" />
+            <circle class="vine-dot vine-dot--tip" cx="177" cy="66" r="4" />
+          </g>
+        </svg>
+        <svg class="callout-vine callout-vine--right" viewBox="400 50 180 390" fill="none" aria-hidden="true">
+          <g class="vine-sway vine-sway--right">
+            <path class="vine-line" d="M425 72c-22 72-11 132 34 181 41 45 77 92 107 174" />
+            <path class="vine-line vine-line--leaf" d="M453 245c49-5 83 17 102 64-49 11-84-11-102-64ZM474 278c-17 47-5 85 37 114 23-45 11-83-37-114Z" />
+            <circle class="vine-dot" cx="425" cy="72" r="6" />
+          </g>
+        </svg>
+        <h2>Have a research question?<br />Let’s see what we can discover together.</h2>
+        <a class="button button--dark" href="work-with-us.html">Start a conversation <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 5l4 4-4 4" /></svg></a>
+      </section>
+      </main>
+      <footer>
+        <div class="footer-brand">
+          <img class="logo" src="brand/Logo_Green.png" alt="KTLN" width="84" height="84" />
+          <p>Boutique Research Consulting</p>
         </div>
-      </div>
+        <div>
+          <p class="eyebrow">Navigate</p>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="team.html">Team</a>
+          <a href="our-work.html">Our work</a>
+          <a href="work-with-us.html">Work with us</a>
+        </div>
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <a href="mailto:info@ktln.org">info@ktln.org</a>
+          <p>Working with partners<br />across the U.S. and beyond.</p>
+        </div>
+        <div class="footer-bottom"><span>© <span data-year>2026</span> KTLN Consulting</span><span>POC &amp; women-owned</span></div>
+      </footer>
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Previous</span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
-      <span class="carousel-control-next-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Next</span>
-    </button>
-  </div>
- -->
-
-  <!-- Marketing messaging and featurettes
-  ================================================== -->
-  <!-- Wrap the rest of the page in another container to center all the content. -->
-
-
-    <!-- Three columns of text below the carousel -->
-    <!-- 
-    NLP analysis of files 
-  -->
-  <div class="row pt-5 px-5">
-    <h1 class = "pt-4">Services</h1>
-      <br>
-
-      <div class = "row pt-5 text-center px-5">
-        <div class="col-lg-4 px-5">
-          <img width="140" height="140" src="assets/icons/landscape.png"></img>
-          <h2>Landscape and System Analysis</h2>
-          <p>We perform landscape and systems analyses for external and internal organizational needs.</p>
-<!--           <p><a class="btn btn-primary" href="#">View details &raquo;</a></p>
- -->        </div><!-- /.col-lg-4 -->
-
-        <div class="col-lg-4 px-5">
-          <img width="140" height="140" src="assets/icons/diversity.png"></img>
-          <h2>Diversity, Equity, and Inclusion Consulting</h2>
-          <p>We help organizations come up with effective DEI policies and analyze their existing policies.</p>
-<!--           <p><a class="btn btn-primary" href="#">View details &raquo;</a></p>
- -->        </div><!-- /.col-lg-4 -->
-
-        <div class="col-lg-4 px-5">
-          <img width="140" height="140" src="assets/icons/survey.png"></img>
-          <h2>Survey Design, Conduction, and Analysis</h2>
-          <p>We design, conduct, and analyze survey data for your organization.</p>
-<!--           <p><a class="btn btn-primary" href="#">View details &raquo;</a></p>
- -->        </div><!-- /.col-lg-4 -->
-      </div>
-
-      <div class = "row pt-5 text-center px-5">
-
-      <div class="col-lg-4 px-5">
-        <img width="140" height="140" src="assets/icons/workshop.png"></img>
-        <h2>Workshops and Facilitation</h2>
-        <p>We design and facilitate workshops, courses, and charrettes with outside experts virtually and in person for your organization.</p>
-<!--         <p><a class="btn btn-primary" href="#">View details &raquo;</a></p>
- -->      </div><!-- /.col-lg-4 -->
-
-      <div class="col-lg-4 px-5">
-        <img width="140" height="140" src="assets/icons/datascience.png"></img>
-        <h2>Data Science</h2>
-        <h2></h2>
-        <p>Conducting statistical analyses and collecting and processing quantitative data to help your organization make data informed decisions.</p>
-<!--         <p><a class="btn btn-primary" href="#">View details &raquo;</a></p>
- -->      </div><!-- /.col-lg-4 -->
-
-      <div class="col-lg-4 px-5">
-        <img width="140" height="140" src="assets/icons/focus.png"></img>
-        <h2>Focus Groups</h2>
-        <p>We design and conduct focus groups for internal and external stakeholders.</p>
-<!--         <p><a class="btn btn-primary" href="#">View details &raquo;</a></p>
- -->      </div><!-- /.col-lg-4 -->
-
-    </div>
-
-      <div class = "row pt-5 text-center px-5">
-
-      <div class="col-lg-4 px-5">
-        <img width="140" height="140" src="assets/icons/nlp.png"></img>
-        <h2>NLP Analysis</h2>
-        <p>We can take large amount of text files from your organization to summarize and find key insights for decision making and analysis.</p>
-<!--         <p><a class="btn btn-primary" href="#">View details &raquo;</a></p>
- -->      </div><!-- /.col-lg-4 -->
-
-
-      <div class="col-lg-4 px-5">
-        <img width="140" height="140" src="assets/icons/interview.png"></img>
-        <h2>Qualitative Interview Studies</h2>
-        <p>We design and conduct research interviews to collect data and insights for your organization.</p>
-<!--         <p><a class="btn btn-primary" href="#">View details &raquo;</a></p>
- -->      </div><!-- /.col-lg-4 -->
-
-
-      <div class="col-lg-4 px-5">
-        <img width="140" height="140" src="assets/icons/web.png"></img>
-        <h2>Interactive Web Artifacts</h2>
-        <p>We make professional data visualizations, interactive maps, interactive worksheets, and more artifacts for your organization.</p>
-<!--         <p><a class="btn btn-primary" href="#">View details &raquo;</a></p>
- -->      </div><!-- /.col-lg-4 -->
-
-    </div>
-
-  </div><!-- /.row -->
-
-
-
-      <div class="text-center">
-        <h2><a class="btn btn-primary btn-lg" href="contact.html">Get in touch &raquo;</a></h2>
-      </div>
-  <!-- FOOTER -->
-  <footer class="container">
-    <p class="float-end"><a href="#">Back to top</a></p>
-    <p>&copy; 2023 KTLN.</p>
-  </footer>
-</main>
-      
+    <script src="js/site.js" defer></script>
   </body>
 </html>

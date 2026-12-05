@@ -1,0 +1,10 @@
+{
+  "description": "A polished consultancy website that showcases services, team, and brand through nature-inspired design, helping prospective clients learn about the firm and connect.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
